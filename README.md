@@ -1,12 +1,14 @@
 # Hi there
 
-I am a software engineer and technical lead. I design web systems, build developer tools, and create workflows for coding agents.
+I am a software engineer and technical lead. I build AI systems, coding agent workflows, and developer tools.
 
-I write most of my code in TypeScript and Go. My work covers web applications, backend APIs, command-line tools, and browser extensions. I focus on tools that automate testing, code review, and specification-driven development.
+I focus on multi-agent coordination, reusable agent skills (structured instructions that guide an agent through a task), and automated code review. I design workflows where agents plan from specifications, run test-first loops, and challenge findings from each other.
+
+I write most of my code in TypeScript and Go. My work covers web applications, backend APIs, desktop apps, command-line tools, and browser extensions.
 
 ## Spec Kit extensions
 
-These open-source extensions add review, planning, and testing workflows to Spec Kit:
+These open-source extensions add review, planning, and testing workflows for coding agents in Spec Kit:
 
 - [spec-kit-tdd](https://github.com/d0whc3r/spec-kit-tdd) records each test-first cycle in any language and makes sure that the tests catch bugs.
 - [spec-kit-product](https://github.com/d0whc3r/spec-kit-product) turns engineering specifications into product requirement documents, stakeholder summaries, and technical designs.
@@ -15,9 +17,11 @@ These open-source extensions add review, planning, and testing workflows to Spec
 
 ## Other projects
 
-[Statsig Browser Extension](https://github.com/d0whc3r/statsig-browser-extension) lets you inspect and override feature gates, experiments, and dynamic configurations in Chrome and Firefox.
+These public repositories cover desktop AI review tools, browser debugging, and storage backups:
 
-[go-s3](https://github.com/d0whc3r/go-s3) backs up files and databases to S3-compatible storage from the command line.
+- [Crosscheck](https://github.com/d0whc3r/crosscheck-releases) is a desktop app that reviews GitHub pull requests with one or two AI agents that challenge findings from each other.
+- [Statsig Browser Extension](https://github.com/d0whc3r/statsig-browser-extension) lets you inspect and override feature gates, experiments, and dynamic configurations in Chrome and Firefox.
+- [go-s3](https://github.com/d0whc3r/go-s3) backs up files and databases to S3-compatible storage from the command line.
 
 ## GitHub stats
 
