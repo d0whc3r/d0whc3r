@@ -1,6 +1,14 @@
 # Hi there
 
-I'm a frontend tech lead at Qdrant. I build web apps and open-source tools for developers.
+I'm a software engineer and technical lead focused on web architecture, developer tooling, and AI-assisted engineering workflows.
+
+I work across the stack—mostly TypeScript and Go—building production web applications, CLI utilities, browser extensions, and open-source tools that make testing, code review, and spec-driven development more rigorous.
+
+## What I build
+
+- **AI-assisted engineering & spec workflows:** extensions and guardrails that keep coding agents grounded in specs, test-first loops, and verifiable evidence.
+- **Developer tooling & CLIs:** lightweight, single-binary tools and browser extensions that remove friction from daily engineering work.
+- **Web applications & architecture:** maintainable, type-safe systems from frontend interfaces to backend APIs and infrastructure tooling.
 
 ## Spec Kit extensions
 
