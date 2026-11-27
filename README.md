@@ -1,4 +1,4 @@
-# Hi, I'm d0whc3r
+# Hi there
 
 I'm a frontend tech lead at Qdrant. I build web apps and open-source tools for developers.
 
@@ -13,3 +13,7 @@ I'm a frontend tech lead at Qdrant. I build web apps and open-source tools for d
 
 - [Statsig Browser Extension](https://github.com/d0whc3r/statsig-browser-extension) lets you inspect and override feature gates, experiments, and dynamic configs in Chrome and Firefox.
 - [go-s3](https://github.com/d0whc3r/go-s3) backs up files and databases to S3-compatible storage from the command line.
+
+## GitHub stats
+
+![Language breakdown across my public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=d0whc3r&layout=compact&theme=default&hide_border=true)
