@@ -16,4 +16,4 @@ I'm a frontend tech lead at Qdrant. I build web apps and open-source tools for d
 
 ## GitHub stats
 
-![Language breakdown across my public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=d0whc3r&layout=compact&theme=default&hide_border=true)
+![Public GitHub activity, including commits, merged pull requests, reviews, and repositories contributed to](https://github-stats-extended.vercel.app/api?username=d0whc3r&custom_title=Public%20GitHub%20activity&show=prs_merged,reviews&hide=prs,issues&hide_rank=true&show_icons=true&include_all_commits=true)
