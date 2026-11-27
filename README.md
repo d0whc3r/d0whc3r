@@ -1,34 +1,15 @@
-# Hi there 👋
+# Hi, I'm d0whc3r
 
-## 🚀 About Me
+I'm a frontend tech lead at Qdrant. I build web apps and open-source tools for developers.
 
-I'm a passionate **Front-End Developer** and **Technical Lead** with extensive experience in modern web technologies. Currently working at **Qdrant**, I specialize in creating robust, scalable applications using cutting-edge technologies.
+## Spec Kit extensions
 
-### 🔧 Tech Stack & Expertise
+- [spec-kit-tdd](https://github.com/d0whc3r/spec-kit-tdd) records a red-green-refactor loop in any language and checks whether the tests catch bugs.
+- [spec-kit-product](https://github.com/d0whc3r/spec-kit-product) turns engineering specs into PRFAQs, lean PRDs, stakeholder summaries, and technical designs.
+- [spec-kit-improve](https://github.com/d0whc3r/spec-kit-improve) reviews a codebase and turns prioritized findings into prompts for new specs.
+- [spec-kit-axi](https://github.com/d0whc3r/spec-kit-axi) lets you review and annotate Spec Kit documents in your browser and send feedback to your coding agent.
 
-- **Languages:** TypeScript, JavaScript, Python, PHP, Golang
-- **Frontend:** Vue.js, React, Modern CSS, Responsive Design
-- **Backend:** Node.js, API Development, Microservices
-- **Tools & Platforms:** Docker, Git, CI/CD, Cloud Services
-- **Specialties:** Authentication Systems, Google Drive API, S3 Integration
+## Other projects
 
-### 🌟 Featured Projects
-
-- **[Vue Auth Plugin](https://github.com/d0whc3r/vue-auth-plugin)** - Vue authentication plugin with TypeScript support
-- **[Node Google Drive](https://github.com/d0whc3r/node-gdrive)** - Google Drive API for Node.js made easy with TypeScript
-- **[Node S3](https://github.com/d0whc3r/node-s3)** - S3 API for Node.js with TypeScript support
-- **[NPM Version Notifier](https://github.com/d0whc3r/npm-version-notifier)** - Yet another npm version notifier
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=d0whc3r&show_icons=true&count_private=true&theme=default&hide_border=true" alt="GitHub Stats" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=d0whc3r&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
-</div>
-
----
-
-*"Passionate about creating efficient, scalable solutions and always eager to learn new technologies."*
+- [Statsig Browser Extension](https://github.com/d0whc3r/statsig-browser-extension) lets you inspect and override feature gates, experiments, and dynamic configs in Chrome and Firefox.
+- [go-s3](https://github.com/d0whc3r/go-s3) backs up files and databases to S3-compatible storage from the command line.
